@@ -223,6 +223,87 @@ mjx-container { break-inside: avoid; }
 .md-alert-text-container::after { content: attr(data-text); text-transform: capitalize; pointer-events: none; margin-right: 1ch; }
 
 </style>
+<style type='text/css'  id="style-codemirror">.CodeMirror { height: auto; }
+.CodeMirror.cm-s-inner { background: inherit; }
+.CodeMirror-scroll { overflow: auto hidden; z-index: 3; }
+.CodeMirror-gutter-filler, .CodeMirror-scrollbar-filler { background-color: rgb(255, 255, 255); }
+.CodeMirror-gutters { border-right: 1px solid rgb(221, 221, 221); background: inherit; white-space: nowrap; }
+.CodeMirror-linenumber { padding: 0px 3px 0px 5px; text-align: right; color: rgb(153, 153, 153); }
+.cm-s-inner .cm-keyword { color: rgb(119, 0, 136); }
+.cm-s-inner .cm-atom, .cm-s-inner.cm-atom { color: rgb(34, 17, 153); }
+.cm-s-inner .cm-number { color: rgb(17, 102, 68); }
+.cm-s-inner .cm-def { color: rgb(0, 0, 255); }
+.cm-s-inner .cm-variable { color: rgb(0, 0, 0); }
+.cm-s-inner .cm-variable-2 { color: rgb(0, 85, 170); }
+.cm-s-inner .cm-variable-3 { color: rgb(0, 136, 85); }
+.cm-s-inner .cm-string { color: rgb(170, 17, 17); }
+.cm-s-inner .cm-property { color: rgb(0, 0, 0); }
+.cm-s-inner .cm-operator { color: rgb(152, 26, 26); }
+.cm-s-inner .cm-comment, .cm-s-inner.cm-comment { color: rgb(170, 85, 0); }
+.cm-s-inner .cm-string-2 { color: rgb(255, 85, 0); }
+.cm-s-inner .cm-meta { color: rgb(85, 85, 85); }
+.cm-s-inner .cm-qualifier { color: rgb(85, 85, 85); }
+.cm-s-inner .cm-builtin { color: rgb(51, 0, 170); }
+.cm-s-inner .cm-bracket { color: rgb(153, 153, 119); }
+.cm-s-inner .cm-tag { color: rgb(17, 119, 0); }
+.cm-s-inner .cm-attribute { color: rgb(0, 0, 204); }
+.cm-s-inner .cm-header, .cm-s-inner.cm-header { color: rgb(0, 0, 255); }
+.cm-s-inner .cm-quote, .cm-s-inner.cm-quote { color: rgb(0, 153, 0); }
+.cm-s-inner .cm-hr, .cm-s-inner.cm-hr { color: rgb(153, 153, 153); }
+.cm-s-inner .cm-link, .cm-s-inner.cm-link { color: rgb(0, 0, 204); }
+.cm-negative { color: rgb(221, 68, 68); }
+.cm-positive { color: rgb(34, 153, 34); }
+.cm-header, .cm-strong { font-weight: 700; }
+.cm-del { text-decoration: line-through; }
+.cm-em { font-style: italic; }
+.cm-link { text-decoration: underline; }
+.cm-error { color: red; }
+.cm-invalidchar { color: red; }
+.cm-constant { color: rgb(38, 139, 210); }
+.cm-defined { color: rgb(181, 137, 0); }
+div.CodeMirror span.CodeMirror-matchingbracket { color: rgb(0, 255, 0); }
+div.CodeMirror span.CodeMirror-nonmatchingbracket { color: rgb(255, 34, 34); }
+.cm-s-inner .CodeMirror-activeline-background { background: inherit; }
+.CodeMirror { position: relative; overflow: hidden; }
+.CodeMirror-scroll { height: 100%; outline: 0px; position: relative; box-sizing: content-box; background: inherit; }
+.CodeMirror-sizer { position: relative; }
+.CodeMirror-gutter-filler, .CodeMirror-hscrollbar, .CodeMirror-scrollbar-filler, .CodeMirror-vscrollbar { position: absolute; z-index: 6; display: none; outline: 0px; }
+.CodeMirror-vscrollbar { right: 0px; top: 0px; overflow: hidden; }
+.CodeMirror-hscrollbar { bottom: 0px; left: 0px; overflow: auto hidden; }
+.CodeMirror-scrollbar-filler { right: 0px; bottom: 0px; }
+.CodeMirror-gutter-filler { left: 0px; bottom: 0px; }
+.CodeMirror-gutters { position: absolute; left: 0px; top: 0px; padding-bottom: 10px; z-index: 3; overflow-y: hidden; }
+.CodeMirror-gutter { white-space: normal; height: 100%; box-sizing: content-box; padding-bottom: 30px; margin-bottom: -32px; display: inline-block; }
+.CodeMirror-gutter-wrapper { position: absolute; z-index: 4; background: 0px 0px !important; border: none !important; }
+.CodeMirror-gutter-background { position: absolute; top: 0px; bottom: 0px; z-index: 4; }
+.CodeMirror-gutter-elt { position: absolute; cursor: default; z-index: 4; }
+.CodeMirror-lines { cursor: text; }
+.CodeMirror pre { border-radius: 0px; border-width: 0px; background: 0px 0px; font-family: inherit; font-size: inherit; margin: 0px; white-space: pre; overflow-wrap: normal; color: inherit; z-index: 2; position: relative; overflow: visible; }
+.CodeMirror-wrap pre { overflow-wrap: break-word; white-space: pre-wrap; word-break: normal; }
+.CodeMirror-code pre { border-right: 30px solid transparent; width: fit-content; }
+.CodeMirror-wrap .CodeMirror-code pre { border-right: none; width: auto; }
+.CodeMirror-linebackground { position: absolute; inset: 0px; z-index: 0; }
+.CodeMirror-linewidget { position: relative; z-index: 2; overflow: auto; }
+.CodeMirror-wrap .CodeMirror-scroll { overflow-x: hidden; }
+.CodeMirror-measure { position: absolute; width: 100%; height: 0px; overflow: hidden; visibility: hidden; }
+.CodeMirror-measure pre { position: static; }
+.CodeMirror div.CodeMirror-cursor { position: absolute; visibility: hidden; border-right: none; width: 0px; }
+.CodeMirror div.CodeMirror-cursor { visibility: hidden; }
+.CodeMirror-focused div.CodeMirror-cursor { visibility: inherit; }
+.cm-searching { background: rgba(255, 255, 0, 0.4); }
+span.cm-underlined { text-decoration: underline; }
+span.cm-strikethrough { text-decoration: line-through; }
+.cm-tw-syntaxerror { color: rgb(255, 255, 255); background-color: rgb(153, 0, 0); }
+.cm-tw-deleted { text-decoration: line-through; }
+.cm-tw-header5 { font-weight: 700; }
+.cm-tw-listitem:first-child { padding-left: 10px; }
+.cm-tw-box { border-style: solid; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-color: inherit; border-top-width: 0px !important; }
+.cm-tw-underline { text-decoration: underline; }
+@media print {
+  .CodeMirror div.CodeMirror-cursor { visibility: hidden; }
+}
+
+</style>
 <link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Open+Sans:400italic,700italic,700,400&amp;subset=latin,latin-ext' type='text/css' />
 <style type='text/css'  id="style-theme_css">:root {
     --side-bar-bg-color: #fafafa;
@@ -612,11 +693,302 @@ header, .context-menu, .megamenu-content, footer{
     background-image: linear-gradient( 180deg , hsla(0, 0%, 100%, 0.8), hsla(0, 0%, 100%, 0)); 
 }
 </style>
+<style type='text/css'  id="style-mathjax">
+mjx-container[jax="SVG"] {
+  direction: ltr;
+}
+
+mjx-container[jax="SVG"] > svg {
+  overflow: visible;
+  min-height: 1px;
+  min-width: 1px;
+}
+
+mjx-container[jax="SVG"] > svg a {
+  fill: blue;
+  stroke: blue;
+}
+
+mjx-assistive-mml {
+  position: absolute !important;
+  top: 0px;
+  left: 0px;
+  clip: rect(1px, 1px, 1px, 1px);
+  padding: 1px 0px 0px 0px !important;
+  border: 0px !important;
+  display: block !important;
+  width: auto !important;
+  overflow: hidden !important;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+mjx-assistive-mml[display="block"] {
+  width: 100% !important;
+}
+
+mjx-container[jax="SVG"][display="true"] {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+mjx-container[jax="SVG"][display="true"][width="full"] {
+  display: flex;
+}
+
+mjx-container[jax="SVG"][justify="left"] {
+  text-align: left;
+}
+
+mjx-container[jax="SVG"][justify="right"] {
+  text-align: right;
+}
+
+g[data-mml-node="merror"] > g {
+  fill: red;
+  stroke: red;
+}
+
+g[data-mml-node="merror"] > rect[data-background] {
+  fill: yellow;
+  stroke: none;
+}
+
+g[data-mml-node="mtable"] > line[data-line], svg[data-table] > g > line[data-line] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > rect[data-frame], svg[data-table] > g > rect[data-frame] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > .mjx-dashed, svg[data-table] > g > .mjx-dashed {
+  stroke-dasharray: 140;
+}
+
+g[data-mml-node="mtable"] > .mjx-dotted, svg[data-table] > g > .mjx-dotted {
+  stroke-linecap: round;
+  stroke-dasharray: 0,140;
+}
+
+g[data-mml-node="mtable"] > g > svg {
+  overflow: visible;
+}
+
+[jax="SVG"] mjx-tool {
+  display: inline-block;
+  position: relative;
+  width: 0;
+  height: 0;
+}
+
+[jax="SVG"] mjx-tool > mjx-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+mjx-tool > mjx-tip {
+  display: inline-block;
+  padding: .2em;
+  border: 1px solid #888;
+  font-size: 70%;
+  background-color: #F8F8F8;
+  color: black;
+  box-shadow: 2px 2px 5px #AAAAAA;
+}
+
+g[data-mml-node="maction"][data-toggle] {
+  cursor: pointer;
+}
+
+mjx-status {
+  display: block;
+  position: fixed;
+  left: 1em;
+  bottom: 1em;
+  min-width: 25%;
+  padding: .2em .4em;
+  border: 1px solid #888;
+  font-size: 90%;
+  background-color: #F8F8F8;
+  color: black;
+}
+
+foreignObject[data-mjx-xml] {
+  font-family: initial;
+  line-height: normal;
+  overflow: visible;
+}
+
+mjx-container[jax="SVG2"] path[data-c], mjx-container[jax="SVG2"] use[data-c] {
+  stroke-width: 3;
+}
+
+g[data-mml-node="xypic"] path {
+  stroke-width: inherit;
+}
+
+.MathJax g[data-mml-node="xypic"] path {
+  stroke-width: inherit;
+}
+</style>
+<style type='text/css'  id="style-mathjax-ni">mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
+							stroke-width: 0;
+						}</style>
 <style type='text/css'  id="style-lp">ol, ul {padding-left: 40px}</style>
 
 <title>README</title>
 </head>
 <body class='typora-export os-windows'><div class='typora-export-content'>
-<div id='write'  class=''><h1 id='luasec-132'><span>LuaSec 1.3.2</span></h1><p><span>LuaSec depends  on OpenSSL, and  integrates with LuaSocket to  make it easy to add secure connections to any Lua applications or scripts.</span></p><p><span>Documentation: </span><a href='https://github.com/brunoos/luasec/wiki' target='_blank' class='url'>https://github.com/brunoos/luasec/wiki</a></p></div></div>
+<div id='write'  class=''><h1 id='luasec'><span>LuaSec</span></h1><p><code>LuaSec</code><span> is a binding for OpenSSL library to provide TLS/SSL communication. It takes an already established TCP connection and creates a secure session between the peers. See the following example of a client and server communication using </span><code>LuaSec</code><span>:</span></p><pre class="md-fences md-end-block ty-contain-cm modeLoaded" spellcheck="false" lang="Lua" style="break-inside: unset;"><div class="CodeMirror cm-s-inner cm-s-null-scroll CodeMirror-wrap" lang="lua"><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 9.52344px; left: 8px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; outline: none;"></textarea></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 0px; margin-bottom: 0px; border-right-width: 0px; padding-right: 0px; padding-bottom: 0px;"><div style="position: relative; top: 0px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"><pre><span>xxxxxxxxxx</span></pre></div><div class="CodeMirror-measure"></div><div style="position: relative; z-index: 1;"></div><div class="CodeMirror-code" role="presentation" style=""><div class="CodeMirror-activeline" style="position: relative;"><div class="CodeMirror-activeline-background CodeMirror-linebackground"></div><div class="CodeMirror-gutter-background CodeMirror-activeline-gutter" style="left: 0px; width: 0px;"></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">-- Client Code</span></span></pre></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-builtin">require</span>(<span class="cm-string">"socket"</span>)</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-builtin">require</span>(<span class="cm-string">"ssl"</span>)</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="" cm-zwsp="">
+</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">-- TLS/SSL client parameters (omitted)</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">local</span> <span class="cm-variable">params</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> </span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">local</span> <span class="cm-variable">conn</span> = <span class="cm-variable">socket.tcp</span>()</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">conn</span>:<span class="cm-variable">connect</span>(<span class="cm-string">"127.0.0.1"</span>, <span class="cm-number">8888</span>)</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> </span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">-- TLS/SSL initialization</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">conn</span> = <span class="cm-variable">ssl.wrap</span>(<span class="cm-variable">conn</span>, <span class="cm-variable">params</span>)</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">conn</span>:<span class="cm-variable">dohandshake</span>()</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">--</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-builtin">print</span>(<span class="cm-variable">conn</span>:<span class="cm-variable">receive</span>(<span class="cm-string">"*l"</span>))</span></pre><div class="" style="position: relative;"><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">conn</span>:<span class="cm-builtin">close</span>()</span></pre></div></div></div></div></div></div><div style="position: absolute; height: 0px; width: 1px; border-bottom: 0px solid transparent; top: 369px;"></div><div class="CodeMirror-gutters" style="display: none; height: 369px;"></div></div></div></pre><pre class="md-fences md-end-block ty-contain-cm modeLoaded" spellcheck="false" lang="lua" style="break-inside: unset;"><div class="CodeMirror cm-s-inner cm-s-null-scroll CodeMirror-wrap" lang="lua"><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 9.52344px; left: 8px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; outline: none;"></textarea></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 0px; margin-bottom: 0px; border-right-width: 0px; padding-right: 0px; padding-bottom: 0px;"><div style="position: relative; top: 0px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"><pre><span>xxxxxxxxxx</span></pre></div><div class="CodeMirror-measure"></div><div style="position: relative; z-index: 1;"></div><div class="CodeMirror-code" role="presentation" style=""><div class="CodeMirror-activeline" style="position: relative;"><div class="CodeMirror-activeline-background CodeMirror-linebackground"></div><div class="CodeMirror-gutter-background CodeMirror-activeline-gutter" style="left: 0px; width: 0px;"></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">-- Server Code</span></span></pre></div><div class="" style="position: relative;"><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-builtin">require</span>(<span class="cm-string">"socket"</span>)</span></pre></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-builtin">require</span>(<span class="cm-string">"ssl"</span>)</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="" cm-zwsp="">
+</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">-- TLS/SSL server parameters (omitted)</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">local</span> <span class="cm-variable">params</span> </span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> </span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">local</span> <span class="cm-variable">server</span> = <span class="cm-variable">socket.tcp</span>()</span></pre><div class="" style="position: relative;"><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">server</span>:<span class="cm-variable">bind</span>(<span class="cm-string">"127.0.0.1"</span>, <span class="cm-number">8888</span>)</span></pre></div><div class="" style="position: relative;"><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">server</span>:<span class="cm-variable">listen</span>()</span></pre></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">local</span> <span class="cm-variable">conn</span> = <span class="cm-variable">server</span>:<span class="cm-variable">accept</span>()</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="" cm-zwsp="">
+</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">-- TLS/SSL initialization</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">conn</span> = <span class="cm-variable">ssl.wrap</span>(<span class="cm-variable">conn</span>, <span class="cm-variable">params</span>)</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">conn</span>:<span class="cm-variable">dohandshake</span>()</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">--</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">conn</span>:<span class="cm-variable">send</span>(<span class="cm-string">"one line\n"</span>)</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">conn</span>:<span class="cm-builtin">close</span>()</span></pre></div></div></div></div></div><div style="position: absolute; height: 0px; width: 1px; border-bottom: 0px solid transparent; top: 415px;"></div><div class="CodeMirror-gutters" style="display: none; height: 415px;"></div></div></div></pre><p><code>LuaSec</code><span> needs a set of information (such as protocol, key, certificate, etc.) to wrap the TCP connection. For instance, we can use the following parameters in the example above:</span></p><pre class="md-fences md-end-block ty-contain-cm modeLoaded" spellcheck="false" lang="lua"><div class="CodeMirror cm-s-inner cm-s-null-scroll CodeMirror-wrap" lang="lua"><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 9.52344px; left: 8px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; outline: none;"></textarea></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 0px; margin-bottom: 0px; border-right-width: 0px; padding-right: 0px; padding-bottom: 0px;"><div style="position: relative; top: 0px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"><pre><span>xxxxxxxxxx</span></pre></div><div class="CodeMirror-measure"></div><div style="position: relative; z-index: 1;"></div><div class="CodeMirror-code" role="presentation" style=""><div class="CodeMirror-activeline" style="position: relative;"><div class="CodeMirror-activeline-background CodeMirror-linebackground"></div><div class="CodeMirror-gutter-background CodeMirror-activeline-gutter" style="left: 0px; width: 0px;"></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">-- Client parameters</span></span></pre></div><div class="" style="position: relative;"><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">local</span> <span class="cm-variable">params</span> = {</span></pre></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;<span class="cm-variable">mode</span> = <span class="cm-string">"client"</span>,</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;<span class="cm-variable">protocol</span> = <span class="cm-string">"any"</span>,</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;<span class="cm-variable">key</span> = <span class="cm-string">"/etc/certs/clientkey.pem"</span>,</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;<span class="cm-variable">certificate</span> = <span class="cm-string">"/etc/certs/client.pem"</span>,</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;<span class="cm-variable">cafile</span> = <span class="cm-string">"/etc/certs/CA.pem"</span>,</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;<span class="cm-variable">verify</span> = <span class="cm-string">"peer"</span>,</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;<span class="cm-variable">options</span> = {<span class="cm-string">"all"</span>, <span class="cm-string">"no_sslv3"</span>}</span></pre><div class="" style="position: relative;"><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">}</span></pre></div></div></div></div></div></div><div style="position: absolute; height: 0px; width: 1px; border-bottom: 0px solid transparent; top: 230px;"></div><div class="CodeMirror-gutters" style="display: none; height: 230px;"></div></div></div></pre><pre class="md-fences md-end-block ty-contain-cm modeLoaded" spellcheck="false" lang="lua"><div class="CodeMirror cm-s-inner cm-s-null-scroll CodeMirror-wrap" lang="lua"><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 9.52344px; left: 8px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; outline: none;"></textarea></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 0px; margin-bottom: 0px; border-right-width: 0px; padding-right: 0px; padding-bottom: 0px;"><div style="position: relative; top: 0px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"></div><div class="CodeMirror-measure"></div><div style="position: relative; z-index: 1;"></div><div class="CodeMirror-code" role="presentation" style=""><div class="CodeMirror-activeline" style="position: relative;"><div class="CodeMirror-activeline-background CodeMirror-linebackground"></div><div class="CodeMirror-gutter-background CodeMirror-activeline-gutter" style="left: 0px; width: 0px;"></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">-- Server parameters</span></span></pre></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">local</span> <span class="cm-variable">params</span> = {</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;<span class="cm-variable">mode</span> = <span class="cm-string">"server"</span>,</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;<span class="cm-variable">protocol</span> = <span class="cm-string">"tlsv1_2"</span>,</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;<span class="cm-variable">key</span> = <span class="cm-string">"/etc/certs/serverkey.pem"</span>,</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;<span class="cm-variable">certificate</span> = <span class="cm-string">"/etc/certs/server.pem"</span>,</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;<span class="cm-variable">cafile</span> = <span class="cm-string">"/etc/certs/CA.pem"</span>,</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;<span class="cm-variable">verify</span> = {<span class="cm-string">"peer"</span>, <span class="cm-string">"fail_if_no_peer_cert"</span>},</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;<span class="cm-variable">options</span> = <span class="cm-string">"all"</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">}</span></pre></div></div></div></div></div><div style="position: absolute; height: 0px; width: 1px; border-bottom: 0px solid transparent; top: 230px;"></div><div class="CodeMirror-gutters" style="display: none; height: 230px;"></div></div></div></pre><h3 id='license'><span>License</span></h3><p><span>See </span><code>https://github.com/OneLuaPro/lua-openssl/blob/master/LICENSE</code><span>.</span></p><hr /><h3 id='index'><span>Index</span></h3><ul><li><p><a href='#ssl_config'><span>ssl.config</span></a></p></li><li><p><a href='#ssl_loadcertificate'><span>ssl.loadcertificate</span></a></p></li><li><p><a href='#ssl_newcontext'><span>ssl.newcontext</span></a></p></li><li><p><a href='#ssl_wrap'><span>ssl.wrap</span></a></p></li><li><p><a href='#conn_close'><span>conn:close</span></a></p></li><li><p><a href='#conn_dohandshake'><span>conn:dohandshake</span></a></p></li><li><p><a href='#conn_exportkeyingmaterial'><span>conn:exportkeyingmaterial</span></a></p></li><li><p><a href='#conn_getalpn'><span>conn:getalpn</span></a></p></li><li><p><a href='#conn_getfinished'><span>conn:getfinished</span></a></p></li><li><p><a href='#conn_getlocalcertificate'><span>conn:getlocalcertificate</span></a></p></li><li><p><a href='#conn_getlocalchain'><span>conn:getlocalchain</span></a></p></li><li><p><a href='#conn_getpeercertificate'><span>conn:getpeercertificate</span></a></p></li><li><p><a href='#conn_getpeerchain'><span>conn:getpeerchain</span></a></p></li><li><p><a href='#conn_getpeerverification'><span>conn:getpeerverification</span></a></p></li><li><p><a href='#conn_getpeerfinished'><span>conn:getpeerfinished</span></a></p></li><li><p><a href='#conn_getsniname'><span>conn:getsniname</span></a></p></li><li><p><a href='#conn_getstats'><span>conn:getstats</span></a></p></li><li><p><a href='#conn_info'><span>conn:info</span></a></p></li><li><p><a href='#conn_receive'><span>conn:receive</span></a></p></li><li><p><a href='#conn_send'><span>conn:send</span></a></p></li><li><p><a href='#conn_setdane'><span>conn:setdane</span></a></p></li><li><p><a href='#conn_setstats'><span>conn:setstats</span></a></p></li><li><p><a href='#conn_settimeout'><span>conn:settimeout</span></a></p></li><li><p><a href='#conn_settlsa'><span>conn:settlsa</span></a></p></li><li><p><a href='#conn_sni'><span>conn:sni</span></a></p></li><li><p><a href='#conn_want'><span>conn:want</span></a></p></li><li><p><a href='#cert_digest'><span>cert:digest</span></a></p></li><li><p><a href='#cert_extensions'><span>cert:extensions</span></a></p></li><li><p><a href='#cert_getsignaturename'><span>cert:getsignaturename</span></a></p></li><li><p><a href='#cert_issued'><span>cert:issued</span></a></p></li><li><p><a href='#cert_issuer'><span>cert:issuer</span></a></p></li><li><p><a href='#cert_notbefore'><span>cert:notbefore</span></a></p></li><li><p><a href='#cert_notafter'><span>cert:notafter</span></a></p></li><li><p><a href='#cert_pem'><span>cert:pem</span></a></p></li><li><p><a href='#cert_pubkey'><span>cert:pubkey</span></a></p></li><li><p><a href='#cert_serial'><span>cert:serial</span></a></p></li><li><p><a href='#cert_setencode'><span>cert:setencode</span></a></p></li><li><p><a href='#cert_subject'><span>cert:subject</span></a></p></li><li><p><a href='#cert_validat'><span>cert:validat</span></a></p></li><li><p><a href='#https_request'><span>https.request</span></a></p></li></ul><hr /><h3 id='<a-idsslconfig><a>sslconfig'><a id="ssl_config"></a><span>ssl.config</span></h3><p><span>Is a table with another tables that export information about OpenSSL&#39;s options, algorithms, curves, protocols, and capabilities.</span></p><hr /><h3 id='<a-idsslloadcertificate><a>sslloadcertificatestr'><a id="ssl_loadcertificate"></a><span>ssl.loadcertificate(str)</span></h3><p><span>Loads a X509 certificate from a string representation. See </span><a href='#user-content-cert_pem'><span>cert:pem()</span></a></p><hr /><h3 id='<a-idsslnewcontext><a>sslnewcontextparams'><a id="ssl_newcontext"></a><span>ssl.newcontext(params)</span></h3><p><span>Creates a context that is used to wrap a TCP connection. In case of errors, the function returns </span><tt><span>nil</span></tt><span>, followed by an error message.</span></p><p><tt><span>params</span></tt><span> is a table that contains parameters to create the context. These parameters can be:</span></p><table><p><tr>
+<td><span>Key</span></td>
+<td><span>Value Type</span></td>
+<td><span>Value</span></td>
+<td><span>Mandatory</span></td>
+</tr></p><p><tr>
+<td><span>mode</span></td>
+<td><span>String</span></td>
+<td><ul>
+<li><span>&quot;client&quot;</span></li>
+<li><span>&quot;server&quot;</span></li>
+</ul>
+</td>
+<td><span>Yes</span></td>
+</tr></p><p><tr>
+<td><span>protocol</span></td>
+<td><span>String</span></td>
+<td></p><ul>
+<li>"any": the SSL library selects the protocol (use `options` to disable the protocols you do not want to use)</li>
+<li>"tlsv1": for TLS version 1</li>
+<li>"tlsv1_1": for TLS version 1.1</li>
+<li>"tlsv1_2": for TLS version 1.2</li>
+<li>"tlsv1_3": for TLS version 1.3 (if available)</li>
+</ul><p></td>
+<td><span>Yes</span></td>
+</tr></p><p><tr>
+<td><span>alpn</span></td>
+<td></p><ul>
+<li>for client: String / Array of strings</li>
+<li>for server: Function / Array of strings</li>
+</ul><p></td>
+<td><span>For client, set the protocol or an array of protocols (in descending order of preference). The server can also set an array of protocols (in descending order of preference) or a callback that must return a protocol name or an array.</span>
+</td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>cafile</span></td>
+<td><span>String</span></td>
+<td><span>Path to the file that contains a set of trusting certificates (in PEM format).</span></td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>capath</span></td>
+<td><span>String</span></td>
+<td><span>Path to the directory that constains a set of files with trusting certificates.</span></td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>certificate</span></td>
+<td><span>String</span></td>
+<td><span>Path to the file that contains the chain certificates. These must be in PEM format and must be sorted starting from the subject&#39;s certificate (client or server), followed by intermediate CA certificates if applicable, and ending at the highest level CA.</span></td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>certificates</span></td>
+<td><span>Array</span></td>
+<td><span>It allows to inform more than one certificate. Each element of array is a table with fields </span><code><span>certificate</span></code><span> (path to the certificate file), </span><code><span>key</span></code><span> (path to the key file), and </span><code><span>password</span></code><span> (string or function). If you set </span><code><span>certificates</span></code><span> field, LuaSec will ignore the fields </span><code><span>certificate</span></code><span>, </span><code><span>key</span></code><span>, and </span><code><span>password</span></code><span> from &quot;main&quot; configuration table.</span></td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>ciphers</span></td>
+<td><span>String</span></td>
+<td><span>The ciphersuites to be used in TLS 1.3 the connection (if available).</span></td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>ciphersuites</span></td>
+<td><span>String</span></td>
+<td><span>The list of ciphers to be used in the connection.</span></td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>curve</span></td>
+<td><span>String</span></td>
+<td><span>Select the elliptic curve.</span></td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>curves_list</span></td>
+<td><span>String</span></td>
+<td><span>A list of curves separated by colon. When both </span><tt><span>curve</span></tt><span> and </span><tt><span>curves_list</span></tt><span> were set, if OpenSSL supports elliptic curve and curves list, the last is used. If OpenSSL supports elliptic curve and does not support curves list, the former is used.</span></td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>dane</span></td>
+<td>
+<span>Boolean</span>
+</td>
+<td>
+<span>A </span><code><span>true</span></code><span> value enables DNS-based Authentication of Named Entities (DANE). A table with </span><code><span>&quot;no_ee_namechecks&quot;</span></code><span> also enables DANE and set the respective flag.</span>
+</td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>depth</span></td>
+<td><span>Number</span></td>
+<td><span>Maximum depth in the certificate chain verification.</span></td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>dhparam</span></td>
+<td><span>Function</span></td>
+<td><span>This callback function must return the DH parameters, used in the handshake.</span></td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>key</span></td>
+<td><span>String</span></td>
+<td><span>Path to the file that contains the key (in PEM format).</span></td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>options</span></td>
+<td><span>String / Table</span></td>
+<td><span>Options to change the behaviour of the OpenSSL library. Use an array of strings for multiple options.  See </span><tt><span>ssl.config.options</span></tt><span> for available options.</span></td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>password</span></td>
+<td><span>String / Function</span></td>
+<td><span>Password of the encrypted key, or a callback function that returns it. If the callback does not return a string, a null password is used.</span></td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>psk</span></td>
+<td></p><ul>
+<li>for client: Function</li>
+<li>for server: Function / Table</li>
+</ul><p><td><span>Set a callback for pre-shared key. For client, it is a callback that receives as parameters: the identity hint (</span><code><span>string</span><code><span> or </span><code><span>nil</span><code><span>), maximum identity length (</span><code><span>number</span><code><span>) allowed to return, and maximum PSK length (</span><code><span>number</span></code><span>) to return. The callback must return the identity (</span><code><span>string</span></code><span>) and the PSK (</span><code><span>string</span></code><span>). For the server, it can be a function callback that receives the identity (</span><code><span>string</span></code><span>) and the maximum PSK length (</span><code><span>number</span></code><span>). The callback returns the PSK (</span><code><span>string</span></code><span>). The server can also setup a table with two fields: </span><code><span>hint</span></code><span> and </span><code><span>callback</span></code><span>. The identity hint (</span><code><span>string</span></code><span>) is sent to the client during the handshake; the callback is the same explained before.</span>
+</td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>verify</span></td>
+<td><span>String / Table</span></td>
+<td><span>Options used to verify the certificates. Use an array of strings for multiple options.</span></p><ul>
+<li>"none"</li>
+<li>"peer"</li>
+<li>"client_once"</li>
+<li>"fail_if_no_peer_cert"</li>
+</ul><p></td>
+<td><span>No</span></td>
+</tr></p><p><tr>
+<td><span>verifyext</span></td>
+<td><span>String / Table</span></td>
+<td><span>Extra options for handshake.</span></p><ul>
+<li>"lsec_continue": Handshake will not stop if an error occurs.</li>
+<li>"lsec_ignore_purpose": Do not check the "purpose" flag (server/client) of the certificate.</li>
+<li>"crl_check": Verify the leaf certificate against the CRL list.</li>
+<li>"crl_check_chain": Verify all the certificate chain against the CRL list.</li>
+</ul><p></td>
+<td><span>No</span></td>
+</tr></p><p></table></p><p><span>Please, see </span><a href='http://www.openssl.org/docs/'><span>OpenSSL documentation</span></a><span> for more information.</span></p><hr /><h3 id='<a-idsslwrap><a>sslwrapsock-params'><a id="ssl_wrap"></a><span>ssl.wrap(sock, params)</span></h3><p><span>Wraps the TCP connection </span><tt><span>sock</span></tt><span> and returns a new object that is used to establish a secure session. In case of error, the function returns </span><tt><span>nil</span></tt><span>, followed by an error message.</span></p><p><tt><span>ssl.wrap</span></tt><span> needs a context, which provides parameters such as protocol, certificate, key, etc., in order to create the new connection object. You can provide a already created context in </span><tt><span>params</span></tt><span> or a table with the parameters. In this case, </span><tt><span>ssl.wrap</span></tt><span> calls </span><tt><span>ssl.newcontext</span></tt><span> to obtain the context.</span></p><p><span>Note: </span><tt><span>ssl.wrap</span></tt><span> invalidates the socket passed as argument. This prevents the garbage collector to close the TCP connection when the socket object is disposed.</span></p><hr /><h3 id='<a-idconnclose><a>connclose'><a id="conn_close"></a><span>conn:close()</span></h3><p><span>Closes the connection.</span></p><hr /><h3 id='<a-idconndohandshake><a>conndohandshake'><a id="conn_dohandshake"></a><span>conn:dohandshake()</span></h3><p><span>Performs theTLS/SSL handshake to establesh the secure connection. In case of success, the function returns </span><tt><span>true</span></tt><span>, otherwise, </span><tt><span>false</span></tt><span> followed by an error message.</span></p><p><span>If timeout is set, </span><tt><span>conn:dohandshake</span></tt><span> can return </span><tt><span>false</span></tt><span> followed by </span><tt><span>&quot;wantread&quot;</span></tt><span> or </span><tt><span>&quot;wantwrite&quot;</span></tt><span> to indicate that the handshake was not finished yet. You have to wait the connection to be readable or writable, respectively (you can use </span><tt><span>socket.select</span></tt><span>), then call </span><tt><span>conn:dohandshake</span></tt><span> again to finish the operation.</span></p><p><span>For example:</span></p><pre class="md-fences md-end-block ty-contain-cm modeLoaded" spellcheck="false" lang=""><div class="CodeMirror cm-s-inner cm-s-null-scroll CodeMirror-wrap" lang=""><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 9.52344px; left: 8px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; outline: none;"></textarea></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 0px; margin-bottom: 0px; border-right-width: 0px; padding-right: 0px; padding-bottom: 0px;"><div style="position: relative; top: 0px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"><pre><span>xxxxxxxxxx</span></pre></div><div class="CodeMirror-measure"></div><div style="position: relative; z-index: 1;"></div><div class="CodeMirror-code" role="presentation" style=""><div class="CodeMirror-activeline" style="position: relative;"><div class="CodeMirror-activeline-background CodeMirror-linebackground"></div><div class="CodeMirror-gutter-background CodeMirror-activeline-gutter" style="left: 0px; width: 0px;"></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">local succ, msg</span></pre></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">conn:settimeout(0)</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">while not succ do</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  succ, msg = conn:dohandshake()</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  if msg == "wantread" then</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;  socket.select({conn}, nil)</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  elseif msg == "wantwrite" then</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;  socket.select(nil, {conn})</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  else</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"> &nbsp;  -- other errors</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  end</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">end</span></pre></div></div></div></div></div><div style="position: absolute; height: 0px; width: 1px; border-bottom: 0px solid transparent; top: 277px;"></div><div class="CodeMirror-gutters" style="display: none; height: 277px;"></div></div></div></pre><hr /><h3 id='<a-idconnexportkeyingmaterial><a>connexportkeyingmaterial'><a id="conn_exportkeyingmaterial"></a><span>conn:exportkeyingmaterial()</span></h3><p><span>Returns some keying material used in the TLS connection creation.</span></p><hr /><h3 id='<a-idconngetalpn><a>conngetalpn'><a id="conn_getalpn"></a><span>conn:getalpn()</span></h3><p><span>Returns the selected protocol.</span></p><hr /><h3 id='<a-idconngetfinished><a>conngetfinished'><a id="conn_getfinished"></a><span>conn:getfinished()</span></h3><p><span>Returns the latest &quot;Finished&quot; message sent out.</span></p><hr /><h3 id='<a-idconngetlocalcertificate><a>conngetlocalcertificaten'><a id="conn_getlocalcertificate"></a><span>conn:getlocalcertificate([n])</span></h3><p><span>Returns the nth certificate of the chain sent to our peer.</span></p><p><span>Default value to </span><code>n</code><span> is 1.</span></p><hr /><h3 id='<a-idconngetlocalchain><a>conngetlocalchain'><a id="conn_getlocalchain"></a><span>conn:getlocalchain()</span></h3><p><span>Returns the chain of certificates sent to the peer.</span></p><hr /><h3 id='<a-idconngetpeercertificate><a>conngetpeercertificaten'><a id="conn_getpeercertificate"></a><span>conn:getpeercertificate([n])</span></h3><p><span>Returns the nth certificate of the peer&#39;s chain certificate that we are connected with.</span></p><p><span>Default value to </span><code>n</code><span> is 1.</span></p><hr /><h3 id='<a-idconngetpeerchain><a>conngetpeerchain'><a id="conn_getpeerchain"></a><span>conn:getpeerchain()</span></h3><p><span>Returns the chain certificate from the peer that we are connected with.</span></p><hr /><h3 id='<a-idconngetpeerverification><a>conngetpeerverification'><a id="conn_getpeerverification"></a><span>conn:getpeerverification()</span></h3><p><span>Returns the verification state of the peer&#39;s chain certificate.</span></p><hr /><h3 id='<a-idconngetpeerfinished><a>conngetpeerfinished'><a id="conn_getpeerfinished"></a><span>conn:getpeerfinished()</span></h3><p><span>Returns the latest &quot;Finished&quot; message received.</span></p><hr /><h3 id='<a-idconngetsniname><a>conngetsniname'><a id="conn_getsniname"></a><span>conn:getsniname()</span></h3><p><span>Returns the severname value specified in the handshake.</span></p><hr /><h3 id='<a-idconngetstats><a>conngetstats'><a id="conn_getstats"></a><span>conn:getstats()</span></h3><p><span>Returns accounting information on the connection, useful for throttling of bandwidth.</span>
+<span>The method returns the number of bytes received, the number of bytes sent, and the age of the connection object in seconds.</span></p><hr /><h3 id='<a-idconninfo><a>conninfofield'><a id="conn_info"></a><span>conn:info([field])</span></h3><p><span>If </span><tt><span>field</span></tt><span> is omitted, this function returns a table with information about the connection.</span></p><ul><li><p><span>algbits</span></p></li><li><p><span>authentication</span></p></li><li><p><span>bits</span></p></li><li><p><span>cipher</span></p></li><li><p><span>compression</span></p></li><li><p><span>encryption</span></p></li><li><p><span>export</span></p></li><li><p><span>key</span></p></li><li><p><span>mac</span></p></li><li><p><span>protocol</span></p></li></ul><p><span>If </span><tt><span>field</span></tt><span> is present, this function returns its value only.</span></p><hr /><h3 id='connreceivepattern'><span>conn:receive(</span><span>[</span>[<span>pattern</span>][, prefix]<span>])</span></h3><p><span>Reads data from the connection conn, according to the specified read pattern:</span></p><ul><li><p><tt><span>&#39;*a&#39;</span></tt><span>: reads from the connection until it is closed. No end-of-line translation is performed;</span></p></li><li><p><tt><span>&#39;*l&#39;</span></tt><span>: reads a line of text from the connection. The line is terminated by a LF character (ASCII 10), optionally preceded by a CR character (ASCII 13). The CR and LF characters are not included in the returned line. In fact, all CR characters are ignored by the pattern. This is the default pattern;</span></p></li><li><p><span>number: causes the method to read a specified number of bytes from the socket.</span></p></li></ul><p><span>The parameter prefix is an optional string to be concatenated to the beginning of any received data before return.</span></p><p><span>If successful, the method returns the received pattern. In case of error, the method returns </span><tt><span>nil</span></tt><span> followed by an error message.</span></p><p><span>Among the error messages, </span><tt><span>&quot;closed&quot;</span></tt><span> indicates that the connection was closed before the transmission was completed; </span><tt><span>&quot;wantread&quot;</span></tt><span> and </span><tt><span>&quot;wantwrite&quot;</span></tt><span> indicates that a timeout occurred during the operation. Also, after the error message, the function returns the partial result of the transmission.</span></p><p><span>In the case of </span><tt><span>&quot;wantread&quot;</span></tt><span> or </span><tt><span>&quot;wantwrite&quot;</span></tt><span> errors, you should wait the connection to be ready for reading or writing, respectively, and call </span><tt><span>conn:receive</span></tt><span> again.</span></p><hr /><h3 id='<a-idconnsend><a>connsenddata--i--j'><a id="conn_send"></a><span>conn:send(data </span><span>[</span><span>, i [, j]])</span></h3><p><span>Sends data through the connection.</span></p><p><tt><span>data</span></tt><span> is the string to be sent. The optional arguments </span><tt><span>i</span></tt><span> and </span><tt><span>j</span></tt><span> work exactly like the standard </span><tt><span>string.sub</span></tt><span> Lua function to allow the selection of a substring to be sent.</span></p><p><span>If successful, the method returns the index of the last byte within </span><tt><span>[i, j]</span></tt><span> that has been sent. Notice that, if </span><tt><span>i</span></tt><span> is 1 or absent, this is effectively the total number of bytes sent. In case of error, the method returns </span><tt><span>nil</span></tt><span>, followed by an error message and the index of the last byte within </span><tt><span>[i, j]</span></tt><span> that has been sent. You might want to try again from the byte following that. </span></p><p><span>Among the error messages, </span><tt><span>&quot;closed&quot;</span></tt><span> indicates that the connection was closed before the transmission was completed; </span><tt><span>&quot;wantread&quot;</span></tt><span> and </span><tt><span>&quot;wantwrite&quot;</span></tt><span> indicates that a timeout occured during the operation.</span></p><p><span>In the case of </span><tt><span>&quot;wantread&quot;</span></tt><span> or </span><tt><span>&quot;wantwrite&quot;</span></tt><span> errors, you should wait the connection to be ready for reading or writing, respectively, and call </span><tt><span>conn:send</span></tt><span> again.</span></p><hr /><h3 id='<a-idconnsetdane><a>connsetdanebasedomain'><a id="conn_setdane"></a><span>conn:setdane(basedomain)</span></h3><p><span>This function enables the use of DNS-based Authentication of Named Entities (DANE) in the connection. It must be called before the handshake. </span><code>basedomain</code><span> will be the primary reference for certificate name checks.</span></p><p><span>Note that </span><code>dane</code><span> field must be </span><code>true</code><span> when creating a new context in order to use DANE.</span></p><hr /><h3 id='<a-idconnsetstats><a>connsetstatsreceived-sent-age'><a id="conn_setstats"></a><span>conn:setstats(received, sent, age)</span></h3><p><span>Resets accounting information on the connection, useful for throttling of bandwidth.</span></p><p><span>Received is a number with the new number of bytes received. Sent is a number with the new number of bytes sent. Age is the new age in seconds.</span></p><p><span>The method returns 1 in case of success and nil otherwise.</span></p><hr /><h3 id='<a-idconnsettimeout><a>connsettimeoutvalue--mode'><a id="conn_settimeout"></a><span>conn:settimeout(value </span><span>[</span><span>, mode])</span></h3><p><span>Changes the timeout values for the connection. By default, the operations </span><tt><span>conn:send</span></tt><span>, </span><tt><span>conn:receive</span></tt><span>, and </span><tt><span>conn:dohandshake</span></tt><span> will block indefinitely, until the operation completes. When a timeout is set and the specified amount of time has elapsed, the affected methods give up and fail with an error code.</span></p><p><span>The amount of time to wait is specified as the </span><tt><span>value</span></tt><span> parameter, in seconds. There are two timeout modes and both can be used together for fine tuning:</span></p><ul><li><p><tt><span>&#39;b&#39;</span></tt><span>: block timeout. Specifies the upper limit on the amount of time LuaSec can be blocked by the operating system while waiting for completion of any single I/O operation. This is the default mode;</span></p></li><li><p><tt><span>&#39;t&#39;</span></tt><span>: total timeout. Specifies the upper limit on the amount of time LuaSec can block a Lua script before returning from a call.</span></p></li></ul><p><span>The </span><tt><span>nil</span></tt><span> timeout value allows operations to block indefinitely. Negative timeout values have the same effect.</span></p><hr /><h3 id='<a-idconnsettlsa><a>connsettlsausage-selector-mtype-data'><a id="conn_settlsa"></a><span>conn:settlsa(usage, selector, mtype, data)</span></h3><p><span>This function can be called one or more times to load the TLSA records. It must be called before the handshake.</span></p><hr /><p><a id="conn_sni" href="#"></a></p><h3 id='connsniname'><span>conn:sni(name)  </span></h3><h3 id='connsnimap---𝑠-𝑡-𝑟-𝑖-𝑐-𝑡-'><span>conn:sni(map </span><mjx-container class="MathJax" jax="SVG" style="position: relative;"><svg xmlns="http://www.w3.org/2000/svg" width="6.481ex" height="1.934ex" role="img" focusable="false" viewBox="0 -661 2864.7 855" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" style="vertical-align: -0.439ex;"><defs><path id="MJX-2-TEX-N-2C" d="M78 35T78 60T94 103T137 121Q165 121 187 96T210 8Q210 -27 201 -60T180 -117T154 -158T130 -185T117 -194Q113 -194 104 -185T95 -172Q95 -168 106 -156T131 -126T157 -76T173 -3V9L172 8Q170 7 167 6T161 3T152 1T140 0Q113 0 96 17Z"></path><path id="MJX-2-TEX-I-1D460" d="M131 289Q131 321 147 354T203 415T300 442Q362 442 390 415T419 355Q419 323 402 308T364 292Q351 292 340 300T328 326Q328 342 337 354T354 372T367 378Q368 378 368 379Q368 382 361 388T336 399T297 405Q249 405 227 379T204 326Q204 301 223 291T278 274T330 259Q396 230 396 163Q396 135 385 107T352 51T289 7T195 -10Q118 -10 86 19T53 87Q53 126 74 143T118 160Q133 160 146 151T160 120Q160 94 142 76T111 58Q109 57 108 57T107 55Q108 52 115 47T146 34T201 27Q237 27 263 38T301 66T318 97T323 122Q323 150 302 164T254 181T195 196T148 231Q131 256 131 289Z"></path><path id="MJX-2-TEX-I-1D461" d="M26 385Q19 392 19 395Q19 399 22 411T27 425Q29 430 36 430T87 431H140L159 511Q162 522 166 540T173 566T179 586T187 603T197 615T211 624T229 626Q247 625 254 615T261 596Q261 589 252 549T232 470L222 433Q222 431 272 431H323Q330 424 330 420Q330 398 317 385H210L174 240Q135 80 135 68Q135 26 162 26Q197 26 230 60T283 144Q285 150 288 151T303 153H307Q322 153 322 145Q322 142 319 133Q314 117 301 95T267 48T216 6T155 -11Q125 -11 98 4T59 56Q57 64 57 83V101L92 241Q127 382 128 383Q128 385 77 385H26Z"></path><path id="MJX-2-TEX-I-1D45F" d="M21 287Q22 290 23 295T28 317T38 348T53 381T73 411T99 433T132 442Q161 442 183 430T214 408T225 388Q227 382 228 382T236 389Q284 441 347 441H350Q398 441 422 400Q430 381 430 363Q430 333 417 315T391 292T366 288Q346 288 334 299T322 328Q322 376 378 392Q356 405 342 405Q286 405 239 331Q229 315 224 298T190 165Q156 25 151 16Q138 -11 108 -11Q95 -11 87 -5T76 7T74 17Q74 30 114 189T154 366Q154 405 128 405Q107 405 92 377T68 316T57 280Q55 278 41 278H27Q21 284 21 287Z"></path><path id="MJX-2-TEX-I-1D456" d="M184 600Q184 624 203 642T247 661Q265 661 277 649T290 619Q290 596 270 577T226 557Q211 557 198 567T184 600ZM21 287Q21 295 30 318T54 369T98 420T158 442Q197 442 223 419T250 357Q250 340 236 301T196 196T154 83Q149 61 149 51Q149 26 166 26Q175 26 185 29T208 43T235 78T260 137Q263 149 265 151T282 153Q302 153 302 143Q302 135 293 112T268 61T223 11T161 -11Q129 -11 102 10T74 74Q74 91 79 106T122 220Q160 321 166 341T173 380Q173 404 156 404H154Q124 404 99 371T61 287Q60 286 59 284T58 281T56 279T53 278T49 278T41 278H27Q21 284 21 287Z"></path><path id="MJX-2-TEX-I-1D450" d="M34 159Q34 268 120 355T306 442Q362 442 394 418T427 355Q427 326 408 306T360 285Q341 285 330 295T319 325T330 359T352 380T366 386H367Q367 388 361 392T340 400T306 404Q276 404 249 390Q228 381 206 359Q162 315 142 235T121 119Q121 73 147 50Q169 26 205 26H209Q321 26 394 111Q403 121 406 121Q410 121 419 112T429 98T420 83T391 55T346 25T282 0T202 -11Q127 -11 81 37T34 159Z"></path></defs><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mo"><use data-c="2C" xlink:href="#MJX-2-TEX-N-2C"></use></g><g data-mml-node="mi" transform="translate(444.7,0)"><use data-c="1D460" xlink:href="#MJX-2-TEX-I-1D460"></use></g><g data-mml-node="mi" transform="translate(913.7,0)"><use data-c="1D461" xlink:href="#MJX-2-TEX-I-1D461"></use></g><g data-mml-node="mi" transform="translate(1274.7,0)"><use data-c="1D45F" xlink:href="#MJX-2-TEX-I-1D45F"></use></g><g data-mml-node="mi" transform="translate(1725.7,0)"><use data-c="1D456" xlink:href="#MJX-2-TEX-I-1D456"></use></g><g data-mml-node="mi" transform="translate(2070.7,0)"><use data-c="1D450" xlink:href="#MJX-2-TEX-I-1D450"></use></g><g data-mml-node="mi" transform="translate(2503.7,0)"><use data-c="1D461" xlink:href="#MJX-2-TEX-I-1D461"></use></g></g></g></svg><mjx-assistive-mml unselectable="on" display="inline"><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>,</mo><mi>s</mi><mi>t</mi><mi>r</mi><mi>i</mi><mi>c</mi><mi>t</mi></math></mjx-assistive-mml></mjx-container><script type="math/tex">, strict</script><span>)</span></h3><p><span>Client uses the first form to inform the </span><tt><span>name</span></tt><span> (string) to connect to a server. This function must be called after </span><tt><span>ssl.wrap()</span></tt><span> and before </span><tt><span>conn:dohandshake()</span></tt><span>.</span></p><p><span>The server uses the second form to register pairs of </span><span>&lt;</span><span>name,context</span><span>&gt;</span><span>, using parameter </span><tt><span>map</span></tt><span> (table). OpenSSL will match the name informed by the client to recover the context to use in the handshake. </span></p><p><span>When the name informed by the client was not registered by the server, if </span><tt><span>strict</span></tt><span> is </span><tt><span>true</span></tt><span>, the handshake fails. If </span><tt><span>strict</span></tt><span> is </span><tt><span>false</span></tt><span>,  the server uses the context passed in </span><tt><span>ssl.wrap()</span></tt><span> call and the handshake proceeds.</span></p><hr /><h3 id='<a-idconnwant><a>connwant'><a id="conn_want"></a><span>conn:want()</span></h3><p><span>Informs the reason that triggers the timeout in the last call of </span><tt><span>conn:send</span></tt><span>, </span><tt><span>conn:receive</span></tt><span>, or </span><tt><span>conn:dohandshake</span></tt><span>. The string </span><tt><span>&quot;read&quot;</span></tt><span> indicates the operation was not performed because the connection was not ready for reading. In the same way, </span><tt><span>&quot;write&quot;</span></tt><span> indicates the connection was not ready for writing. If the operations were successfully complited, the string </span><tt><span>&quot;nothing&quot;</span></tt><span> is returned.</span></p><hr /><h3 id='<a-idcertdigest><a>certdigestalg'><a id="cert_digest"></a><span>cert:digest([alg])</span></h3><p><span>Computes the certificate fingerprint.</span></p><p><code>alg</code><span> can be </span><code>&quot;sha1&quot;</code><span> (default), </span><code>&quot;sha256&quot;</code><span>, or </span><code>&quot;sha512&quot;</code><span>.</span></p><hr /><h3 id='<a-idcertextensions><a>certextensions'><a id="cert_extensions"></a><span>cert:extensions()</span></h3><p><span>Retrieves the extension fields from certificate.</span></p><hr /><h3 id='<a-idcertgetsignaturename><a>certgetsignaturename'><a id="cert_getsignaturename"></a><span>cert:getsignaturename()</span></h3><p><span>Retrieves the signature&#39;s name of the certificate.</span></p><hr /><h3 id='<a-idcertissued><a>certissuedsubject'><a id="cert_issued"></a><span>cert:issued(subject)</span></h3><p><span>Verifies if certificate </span><code>cert</code><span> issued the certificate </span><code>subject</code><span>.</span></p><hr /><h3 id='<a-idcertissuer><a>certissuer'><a id="cert_issuer"></a><span>cert:issuer()</span></h3><p><span>Retrives the Issuer field from certificate.</span></p><hr /><h3 id='<a-idcertnotbefore><a>certnotbefore'><a id="cert_notbefore"></a><span>cert:notbefore()</span></h3><p><span>Returns the &quot;not before&quot; date.</span></p><hr /><h3 id='<a-idcertnotafter><a>certnotafter'><a id="cert_notafter"></a><span>cert:notafter()</span></h3><p><span>Returns the &quot;not after&quot; date.</span></p><hr /><h3 id='<a-idcertpem><a>certpem'><a id="cert_pem"></a><span>cert:pem()</span></h3><p><span>Exports the certificate as string in PEM format. See </span><a href='#user-content-ssl_loadcertificate'><span>ssl.loadcertificate()</span></a></p><hr /><h3 id='<a-idcertpubkey><a>certpubkey'><a id="cert_pubkey"></a><span>cert:pubkey()</span></h3><p><span>Returns the public key in PEM format.</span></p><hr /><h3 id='<a-idcertserial><a>certserial'><a id="cert_serial"></a><span>cert:serial()</span></h3><p><span>Returns the certificate&#39;s Serial Number.</span></p><hr /><h3 id='<a-idcertsetencode><a>certsetencodeencode'><a id="cert_setencode"></a><span>cert:setencode(encode)</span></h3><p><span>Set how strings like hostname or email are encoded in the certificate.</span></p><p><span>Supported encodes: </span><code>&quot;ai5&quot;</code><span> for ASCII and </span><code>&quot;utf8&quot;</code><span> for UTF-8.</span></p><hr /><h3 id='<a-idcertsubject><a>certsubject'><a id="cert_subject"></a><span>cert:subject()</span></h3><p><span>Retrives the Subject from certificate.</span></p><hr /><h3 id='<a-idcertvalidat><a>certvalidatt'><a id="cert_validat"></a><span>cert:validat(t)</span></h3><p><span>Checks if the certificate is valid in a given time.</span></p><hr /><h3 id='<a-idhttpsrequest><a>httpsrequesturl---body'><a id="https_request"></a><span>https.request(url [ , body])</span></h3><p><span>This is a simple HTTPS client built on top of LuaSocket&#39;s HTTP module. This function creates a custom </span><tt><span>create</span></tt><span> function, that performs the secure connection with the server, and passes it to LuaSocket.</span></p><p><span>If </span><tt><span>url</span></tt><span> is a table, it should contain an union of LuaSocket&#39;s HTTP options and LuaSec configuration. However, the current implementation does not support proxy nor URL redirection, so the fields </span><tt><span>redirect</span></tt><span> and </span><tt><span>proxy</span></tt><span> are not supported in </span><tt><span>url</span></tt><span>. Also, setting </span><tt><span>http.PROXY</span></tt><span> is not permitted.</span></p><p><span>In the case </span><tt><span>url</span></tt><span> is a string, the module uses the following default configuration to establish the connection:</span></p><pre class="md-fences md-end-block ty-contain-cm modeLoaded" spellcheck="false" lang=""><div class="CodeMirror cm-s-inner cm-s-null-scroll CodeMirror-wrap" lang=""><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 9.52344px; left: 8px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; outline: none;"></textarea></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 0px; margin-bottom: 0px; border-right-width: 0px; padding-right: 0px; padding-bottom: 0px;"><div style="position: relative; top: 0px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"><pre><span>xxxxxxxxxx</span></pre></div><div class="CodeMirror-measure"></div><div style="position: relative; z-index: 1;"></div><div class="CodeMirror-code" role="presentation" style=""><div class="CodeMirror-activeline" style="position: relative;"><div class="CodeMirror-activeline-background CodeMirror-linebackground"></div><div class="CodeMirror-gutter-background CodeMirror-activeline-gutter" style="left: 0px; width: 0px;"></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">default = {</span></pre></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  protocol = "any",</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  options = "all",</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  verify = "none",</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">}</span></pre></div></div></div></div></div><div style="position: absolute; height: 0px; width: 1px; border-bottom: 0px solid transparent; top: 115px;"></div><div class="CodeMirror-gutters" style="display: none; height: 115px;"></div></div></div></pre><p><span>The parameter </span><tt><span>body</span></tt><span> is an optional string sent as request body.</span></p><p><span>In case of failure, </span><tt><span>https.requet</span></tt><span> returns </span><tt><span>nil</span></tt><span> followed by an error message. In case of success, if </span><tt><span>url</span></tt><span> is a string, the function returns the response&#39;s body, status code, headers, and status line. If </span><tt><span>url</span></tt><span> is a table, the function returns the same results, except the response&#39;s body is replaced by the value 1.</span></p><p><span>For example:</span></p><pre class="md-fences md-end-block ty-contain-cm modeLoaded" spellcheck="false" lang=""><div class="CodeMirror cm-s-inner cm-s-null-scroll CodeMirror-wrap" lang=""><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 9.52344px; left: 8px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; outline: none;"></textarea></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 0px; margin-bottom: 0px; border-right-width: 0px; padding-right: 0px; padding-bottom: 0px;"><div style="position: relative; top: 0px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"><span><span>​</span>x</span></div><div class="CodeMirror-measure"></div><div style="position: relative; z-index: 1;"></div><div class="CodeMirror-code" role="presentation" style=""><div class="CodeMirror-activeline" style="position: relative;"><div class="CodeMirror-activeline-background CodeMirror-linebackground"></div><div class="CodeMirror-gutter-background CodeMirror-activeline-gutter" style="left: 0px; width: 0px;"></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">local res, code, headers, status = https.request("https://www.site.com.br")</span></pre></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="" cm-zwsp="">
+</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">local one, code, headers, status = https.request {</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  url = "https://www.site.com.br",</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  sink = ltn12.sink.file(io.stdout),</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  protocol = "any",</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  options = "all",</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  verify = "none",</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">}</span></pre></div></div></div></div></div><div style="position: absolute; height: 0px; width: 1px; border-bottom: 0px solid transparent; top: 207px;"></div><div class="CodeMirror-gutters" style="display: none; height: 207px;"></div></div></div></pre></div></div>
 </body>
 </html>
