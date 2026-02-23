@@ -89,29 +89,31 @@ set(INSTALL_TOP_LDIR
 add_library(luasec SHARED)
 # setup lua include directory
 target_include_directories(luasec PRIVATE ${LIBLUA_INCLUDEDIR})
-# setup platform-specific sources, compile and linker options
-if(WIN32 AND NOT MinGW)
-  # Important definitions for DLL and symbol export
-  add_definitions(-DLUA_BUILD_AS_DLL -DLUA_LIB)
-  # set deviating library output name
-  set_target_properties(luasec PROPERTIES PREFIX "")
-  set_target_properties(luasec PROPERTIES OUTPUT_NAME ssl)
-  # Compile options
-  target_compile_definitions(luasec PRIVATE WIN32_LEAN_AND_MEAN
-    WAITFD_R=1 WAITFD_W=2 WAITFD_E=4 WAITFD_C=3
-    _WINDLL _WIN32 _CRT_SECURE_NO_WARNINGS
-    WITH_LUASOCKET OPENSSL_API_COMPAT=0x10101000L)
-  # We silently assume LibreSSL is available with headers and static lib
-  target_link_options(luasec PRIVATE /LIBPATH:${LIBLUA_LIBDIR} liblua.lib
-    ssl.lib crypto.lib libluasocket.lib ws2_32.lib bcrypt.lib)
-else()
-  message(FATAL_ERROR "Not yet fully implemented.")
-endif()
 # plattform-independend sources
 target_sources(luasec PRIVATE
   src/compat.h src/context.c src/ec.c src/options.h src/ssl.c src/x509.h
   src/config.c src/context.h src/ec.h src/options.c src/ssl.h src/x509.c
 )
+# setup platform-specific sources, compile and linker options
+if(WIN32 AND NOT MinGW)
+  # Important definitions for DLL and symbol export
+  target_compile_definitions(luasec PRIVATE
+    LUA_BUILD_AS_DLL LUA_LIB WIN32_LEAN_AND_MEAN
+    WAITFD_R=1 WAITFD_W=2 WAITFD_E=4 WAITFD_C=3
+    _WINDLL _WIN32 _CRT_SECURE_NO_WARNINGS
+    WITH_LUASOCKET OPENSSL_API_COMPAT=0x10101000L
+  )
+  # set deviating library output name
+  set_target_properties(luasec PROPERTIES PREFIX "")
+  set_target_properties(luasec PROPERTIES OUTPUT_NAME ssl)
+  # Compile options
+  # We silently assume LibreSSL is available with headers and static lib
+  target_link_directories(luasec PRIVATE ${LIBLUA_LIBDIR})
+  target_link_libraries(luasec PRIVATE liblua.lib
+    ssl.lib crypto.lib libluasocket.lib ws2_32.lib bcrypt.lib)
+else()
+  message(FATAL_ERROR "Not yet fully implemented.")
+endif()
 # Install
 install(TARGETS luasec RUNTIME DESTINATION ${INSTALL_TOP_CDIR})
 # install lua files to defined locations
