@@ -207,6 +207,9 @@ static int ssl_recv(void *ctx, char *data, size_t count, size_t *got,
   *got = 0;
   if (ssl->state != LSEC_STATE_CONNECTED)
     return IO_CLOSED;
+  /* SSL_read() returns 0 if asked for 0 bytes, which looks like an EOF */
+  if (count == 0)
+    return IO_DONE;
   for ( ; ; ) {
     ERR_clear_error();
     err = SSL_read(ssl->ssl, data, (int)count);
